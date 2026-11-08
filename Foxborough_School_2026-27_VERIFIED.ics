@@ -2033,4 +2033,36 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:🍎 Lunch — Chicken Patty / Smoothie & Cereal
 DESCRIPTION:Entrée choices: Chicken Patty Sandwich\; Vegan Patty Sandwich\; Strawberry Smoothie & Cereal Bar\; Taco Max Snacks. Served with Fresh Fruit & Veggie Bar\, Oven Fries\, Ice Cold Milk\, and Pretzels.
 END:VEVENT
+BEGIN:VEVENT
+UID:burrell-textile-drive-start-20261120@openai.local
+DTSTART;TZID=America/New_York:20261120T120000
+SUMMARY:👕 Textile Drive Begins
+LOCATION:Burrell School Parking Lot
+DESCRIPTION:Textile donations may be dropped off inside the trailer in the school parking lot beginning after 12:00 PM. Collection continues through early Monday morning\, November 23.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-textile-drive-end-20261123@openai.local
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:👕 Textile Drive — Final Collection
+DESCRIPTION:Final collection for the Burrell textile drive takes place early this morning.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-book-fair-start-20261130@openai.local
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:📚 Scholastic Book Fair Begins
+DESCRIPTION:Scholastic Book Fair at Burrell. Students will have the opportunity to shop for books throughout the week.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-book-fair-end-20261204@openai.local
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:📚 Scholastic Book Fair Ends
+DESCRIPTION:Final day of the Scholastic Book Fair at Burrell.
+END:VEVENT
+
 END:VCALENDAR

@@ -859,7 +859,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lyman-orchards-pickup-20261119@openai.local
 DTSTART;TZID=America/New_York:20261119T150000
-DTEND;TZID=America/New_York:20261119T180000
+DTEND;TZID=America/New_York:20261119T170000
 SUMMARY:🥧 Lyman Orchards Pie Pickup
 LOCATION:Burrell Lobby
 END:VEVENT

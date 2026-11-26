@@ -2064,5 +2064,140 @@ DTEND;VALUE=DATE:20261205
 SUMMARY:📚 Scholastic Book Fair Ends
 DESCRIPTION:Final day of the Scholastic Book Fair at Burrell.
 END:VEVENT
+BEGIN:VEVENT
+UID:lunch-20261201@openai.local
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🍎 Lunch — Pizza Sticks / Turkey Rollup
+DESCRIPTION:Entrée choices: Pizza Sticks & Sauce\; Turkey & Cheese Rollup\; Chicken Caesar Salad. Served with Fresh Fruit & Veggie Bar\, Crunchy Baby Carrots\, Ice Cold Milk\, and Potato Chips.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261202@openai.local
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:🍎 Lunch — Pasta & Meatballs / Corn Dogs
+DESCRIPTION:Entrée choices: Pasta & Meatballs\; Pasta & Marinara with String Cheese\; Mini Chicken Corn Dogs\; Yogurt Berry Parfait. Served with Fresh Fruit & Veggie Bar\, Soft Breadstick\, Roasted Broccoli\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261203@openai.local
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:🍎 Lunch — French Toast & Sausage / Popcorn Chicken
+DESCRIPTION:Entrée choices: French Toast & Sausage\; Popcorn Chicken & Roll\; Vegan Nuggets\; Wheat Cracker Power Pack. Served with Fresh Fruit & Veggie Bar\, Sweet Potato Fries\, Sliced Cucumbers\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261204@openai.local
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:🍎 Lunch — School Baked Pizza / Hummus Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Hummus Fun Lunch\; Sunbutter & Jelly with String Cheese. Served with Fresh Fruit & Veggie Bar\, Marinated Chick Peas\, Ice Cold Milk\, and Giant Goldfish Graham.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261207@openai.local
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:🍎 Lunch — Chicken Tenders / Beef Soft Taco
+DESCRIPTION:Entrée choices: Chicken Tenders\; Vegan Nuggets\; Beef Soft Taco\; Soft Pretzel & Yogurt. Served with Steamy Rice\, Corn Salsa\, Fresh Fruit & Veggie Bar\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261208@openai.local
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🍎 Lunch — Pizza Crunchers / Burger
+DESCRIPTION:Entrée choices: Pizza Crunchers\; Hamburger/Cheeseburger or Vegan Patty\; Bagel Lunch. Served with Broccoli & Dip\, Fresh Fruit & Veggie Bar\, Ice Cold Milk\, and Potato Chips.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261209@openai.local
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🍎 Lunch — Pasta & Meat Sauce / Caesar Salad
+DESCRIPTION:Entrée choices: Pasta & Meat Sauce\; Pasta with Marinara & String Cheese\; Chicken Caesar Salad\; Yogurt Berry Parfait. Served with Fresh Fruit & Veggie Bar\, Steamed Carrots\, Texas Toast\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261210@openai.local
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🍎 Lunch — Chicken Patty / Meatball Sub
+DESCRIPTION:Entrée choices: Chicken Patty Sandwich\; Vegan Patty Sandwich\; Meatball Sub\; Nacho Power Pack. Served with Fresh Fruit & Veggie Bar\, Potato Smiles\, Ice Cold Milk\, and Apple Crisp.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261211@openai.local
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🍎 Lunch — School Baked Pizza / Cereal Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Cereal Fun Lunch\; Wheat Cracker Lunch. Served with Fresh Fruit & Veggie Bar\, Ranched Up Hummus\, Ice Cold Milk\, and Oreos.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261214@openai.local
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🍎 Lunch — Popcorn Chicken / Stuffed Crust Pizza
+DESCRIPTION:Entrée choices: Popcorn Chicken & Dinner Roll\; Vegan Nuggets & Roll\; Stuffed Crust Pizza\; Soft Pretzel & Yogurt. Served with Fresh Fruit & Veggie Bar\, Carrot Sticks\, Mashed Potatoes\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261215@openai.local
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🍎 Lunch — Beef Nachos / Grilled Cheese
+DESCRIPTION:Entrée choices: Beef Nachos\; Grilled Cheese Sandwich\; Yogurt & Blueberry Muffin. Served with Fresh Fruit & Veggie Bar\, Steamed Rice\, Golden Corn\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261216@openai.local
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🍎 Lunch — Pasta & Meatballs / Caesar Salad
+DESCRIPTION:Entrée choices: Pasta & Meatballs\; Pasta & Marinara with String Cheese\; Chicken Caesar Salad\; Bagel Lunch. Served with Fresh Fruit & Veggie Bar\, Sweet Spinach Salad\, Ice Cold Milk\, and Fresh Baked Cookie.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261217@openai.local
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🍎 Lunch — Mac & Cheese / Hot Dog
+DESCRIPTION:Entrée choices: Creamy Mac & Cheese\; Hot Dog\; Nacho Power Pack. Served with Fresh Fruit & Veggie Bar\, Seasoned Mixed Veggies\, Ice Cold Milk\, and Animal Crackers.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261218@openai.local
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🍎 Lunch — School Baked Pizza / Hummus Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Hummus Fun Lunch\; Sunbutter & Jelly with String Cheese. Served with Fresh Fruit & Veggie Bar\, Marinated Chick Peas\, Ice Cold Milk\, and Jolly Frozen Juice Cup.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261221@openai.local
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🍎 Lunch — Chicken Tenders / Good Crust Pizza
+DESCRIPTION:Entrée choices: Chicken Tenders\; Vegan Nuggets\; The Good Crust Pizza\; Soft Pretzel & Yogurt. Served with Fresh Fruit & Veggie Bar\, Tortilla Chips & Salsa\, Celery & Carrot Sticks\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261222@openai.local
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:🍎 Lunch — Chicken Parm / Burger
+DESCRIPTION:Entrée choices: Chicken Parm Sandwich\; Hamburger/Cheeseburger or Vegan Patty\; Wheat Cracker Power Pack. Served with Fresh Fruit & Veggie Bar\, Steamed Broccoli\, Ice Cold Milk\, and Holiday Cookie.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20261223@openai.local
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🍎 Early Release Lunch — Nacho Power Pack
+DESCRIPTION:Early release lunch. Nacho Power Pack with tortilla chips\, cheddar cheese cup\, sunflower seeds\, salsa\, dried apple chips\, and milk. Please order on LINQ.
+END:VEVENT
 
 END:VCALENDAR

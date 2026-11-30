@@ -2199,5 +2199,61 @@ DTEND;VALUE=DATE:20261224
 SUMMARY:🍎 Early Release Lunch — Nacho Power Pack
 DESCRIPTION:Early release lunch. Nacho Power Pack with tortilla chips\, cheddar cheese cup\, sunflower seeds\, salsa\, dried apple chips\, and milk. Please order on LINQ.
 END:VEVENT
+BEGIN:VEVENT
+UID:burrell-winter-craft-night-20261203@openai.local
+DTSTART;TZID=America/New_York:20261203T170000
+DTEND;TZID=America/New_York:20261203T190000
+SUMMARY:❄️ Winter Craft Night at the Book Fair
+LOCATION:Burrell Elementary School
+DESCRIPTION:Festive evening of winter crafts\, Book Fair shopping\, and family fun with the Burrell community.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-inclusive-spirit-20261207@openai.local
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:👕 Crazy Mix & Match Day
+DESCRIPTION:Inclusive Schools Spirit Week. Wear mismatched clothes to celebrate how our differences unite us.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-inclusive-spirit-20261208@openai.local
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:🏈 Teamwork Tuesday
+DESCRIPTION:Inclusive Schools Spirit Week. Wear your favorite team's jersey or logo.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-inclusive-spirit-20261209@openai.local
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:🌈 Colors Connect Us Day
+DESCRIPTION:Wear your assigned grade-level color. Preschool: Pink\; Kindergarten: Red\; Grade 1: Orange\; Grade 2: Yellow\; Grade 3: Green\; Grade 4: Blue\; Staff: Purple.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-inclusive-spirit-20261210@openai.local
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:🌟 Future Me Day
+DESCRIPTION:Inclusive Schools Spirit Week. Dress as what you want to be when you grow up.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-inclusive-spirit-20261211@openai.local
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:💙 Unity Friday
+DESCRIPTION:Inclusive Schools Spirit Week. Wear Burrell gear to show school spirit and unity.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-term1-report-cards-20261207@openai.local
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:📄 Term I Report Cards
+DESCRIPTION:Term I report cards and special education progress reports will be sent home in students' backpacks.
+END:VEVENT
 
 END:VCALENDAR

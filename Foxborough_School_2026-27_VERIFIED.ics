@@ -1,4 +1,4 @@
-BEGIN:VCALENDAR
+in BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//OpenAI//Foxborough School Calendar//EN
 CALSCALE:GREGORIAN
@@ -2056,14 +2056,14 @@ DTEND;VALUE=DATE:20261201
 SUMMARY:📚 Scholastic Book Fair Begins
 DESCRIPTION:Scholastic Book Fair at Burrell. Students will have the opportunity to shop for books throughout the week.
 END:VEVENT
-
 BEGIN:VEVENT
-UID:burrell-book-fair-end-20261204@openai.local
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:burrell-book-fair-end-20261207@openai.local
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:📚 Scholastic Book Fair Ends
 DESCRIPTION:Final day of the Scholastic Book Fair at Burrell.
 END:VEVENT
+
 BEGIN:VEVENT
 UID:lunch-20261201@openai.local
 DTSTART;VALUE=DATE:20261201

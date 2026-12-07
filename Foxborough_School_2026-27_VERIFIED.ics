@@ -2255,5 +2255,22 @@ DTEND;VALUE=DATE:20261208
 SUMMARY:📄 Term I Report Cards
 DESCRIPTION:Term I report cards and special education progress reports will be sent home in students' backpacks.
 END:VEVENT
+BEGIN:VEVENT
+UID:burrell-pto-meeting-20270113@openai.local
+DTSTART;TZID=America/New_York:20270113T190000
+DTEND;TZID=America/New_York:20270113T200000
+SUMMARY:📚 PTO Meeting
+LOCATION:Burrell Cafeteria
+DESCRIPTION:Burrell PTO meeting. All Burrell families are welcome.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-bingo-20270205@openai.local
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:🎱 Burrell Bingo — Save the Date
+LOCATION:Conrad's
+DESCRIPTION:Save the date for a Burrell PTO bingo night at Conrad's. More details to come.
+END:VEVENT
 
 END:VCALENDAR

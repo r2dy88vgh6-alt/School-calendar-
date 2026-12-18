@@ -2272,5 +2272,147 @@ SUMMARY:🎱 Burrell Bingo — Save the Date
 LOCATION:Conrad's
 DESCRIPTION:Save the date for a Burrell PTO bingo night at Conrad's. More details to come.
 END:VEVENT
+BEGIN:VEVENT
+UID:lunch-20270105@openai.local
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🍎 Lunch — Mandarin Orange Chicken / Falafel
+DESCRIPTION:Entrée choices: Mandarin Orange Chicken\; Falafel & Pita Chips\; Pizza for One\; Ham & Cheese Croissant. Served with Teriyaki Noodles\, Glazed Carrots\, Fresh Fruit & Veggie Bar\, and Ice Cold Milk.
+END:VEVENT
 
+BEGIN:VEVENT
+UID:lunch-20270106@openai.local
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🍎 Lunch — Pasta / Smoothie & Cereal
+DESCRIPTION:Entrée choices: Pasta & Meat Sauce or Pasta Marinara with String Cheese\; Strawberry Smoothie & Cereal Bar\; Pizza Power Pack. Served with Fresh Fruit & Veggie Bar\, Garlic Green Beans\, Texas Toast\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270107@openai.local
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🍎 Lunch — Chicken Patty / Caesar Salad
+DESCRIPTION:Entrée choices: Chicken Patty Sandwich\; Vegan Patty Sandwich\; Chicken Caesar Salad\; Bagel Lunch. Served with Fresh Fruit & Veggie Bar\, Tater Tots\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270108@openai.local
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:🍎 Lunch — School Baked Pizza / Cereal Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Cereal Fun Lunch\; Sunbutter & Jelly with String Cheese. Served with Fresh Fruit & Veggie Bar\, Red Pepper Strips\, Roasted Chick Peas\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270111@openai.local
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:🍎 Lunch — Popcorn Chicken / Grilled Cheese
+DESCRIPTION:Entrée choices: Popcorn Chicken & Roll\; Vegan Nuggets & Roll\; Grilled Cheese Sandwich\; Sunbutter & Jelly Sandwich with String Cheese. Served with Veggie Sticks & Dip\, Fresh Fruit & Veggie Bar\, Ice Cold Milk\, and Fritos Corn Chips.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270112@openai.local
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:🍎 Lunch — Chicken Parm / Burger
+DESCRIPTION:Entrée choices: Chicken Parm Sandwich\; Cheeseburger or Vegan Patty\; Wheat Cracker Power Pack. Served with Fresh Fruit & Veggie Bar\, Ice Cold Milk\, and Mini Rice Krispy Treat.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270113@openai.local
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:🍎 Lunch — Cheese Lasagna / Hot Dog
+DESCRIPTION:Entrée choices: Cheese Lasagna\; Hot Dog\; Bagel Lunch. Served with Fresh Fruit & Veggie Bar\, Caesar Side Salad\, Baked Beans\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270114@openai.local
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🍎 Lunch — Waffles & Sausage / Drumstick
+DESCRIPTION:Entrée choices: Eggo Waffles & Sausage\; Breaded Chicken Drumstick\; Pizza Power Pack. Served with Fresh Fruit & Veggie Bar\, Potato Wedges\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270115@openai.local
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🍎 Lunch — School Baked Pizza / Cereal Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Cereal Fun Lunch\; Wheat Cracker Lunch. Served with Fresh Fruit & Veggie Bar\, Baby Carrots\, Ice Cold Milk\, and Scooby Doo Grahams.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270119@openai.local
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:🍎 Lunch — Pizza Crunchers / Burger
+DESCRIPTION:Entrée choices: Pizza Crunchers\; Cheeseburger or Vegan Patty\; Bagel Lunch. Served with Broccoli & Dip\, Fresh Fruit & Veggie Bar\, Ice Cold Milk\, and Potato Chips.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270120@openai.local
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🍎 Lunch — Pasta & Meat Sauce / Caesar Salad
+DESCRIPTION:Entrée choices: Pasta & Meat Sauce or Pasta Marinara with String Cheese\; Chicken Caesar Salad\; Yogurt Berry Parfait. Served with Fresh Fruit & Veggie Bar\, Steamed Carrots\, Texas Toast\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270121@openai.local
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🍎 Lunch — Chicken Patty / Meatball Sub
+DESCRIPTION:Entrée choices: Chicken Patty Sandwich\; Vegan Patty Sandwich\; Meatball Sub\; Nacho Power Pack. Served with Fresh Fruit & Veggie Bar\, Potato Smiles\, Ranched Up Hummus\, Ice Cold Milk\, and Apple Crisp.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270122@openai.local
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🍎 Lunch — School Baked Pizza / Cereal Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Cereal Fun Lunch\; Wheat Cracker Lunch. Served with Fresh Fruit & Veggie Bar\, Sliced Cucumbers\, Ranched Up Hummus\, Ice Cold Milk\, and Oreos.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270125@openai.local
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:🍎 Lunch — BBQ Chicken / Stuffed Crust Pizza
+DESCRIPTION:Entrée choices: BBQ Chicken with Dick & Jane Crackers\; Popcorn Chicken & Dinner Roll\; Vegan Nuggets & Roll\; Stuffed Crust Pizza\; Soft Pretzel & Yogurt. Served with Fresh Fruit & Veggie Bar\, Mashed Potatoes\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270126@openai.local
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:🍎 Lunch — Beef Nachos / Grilled Cheese
+DESCRIPTION:Entrée choices: Beef Nachos\; Grilled Cheese Sandwich\; Yogurt & Blueberry Muffin. Served with Fresh Fruit & Veggie Bar\, Steamed Rice\, Golden Corn\, and Ice Cold Milk.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270127@openai.local
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:🍎 Lunch — Pasta & Meatballs / Caesar Salad
+DESCRIPTION:Entrée choices: Pasta & Meatballs\; Pasta & Marinara\; Chicken Caesar Salad\; Bagel Lunch. Served with Fresh Fruit & Veggie Bar\, Sweet Spinach Salad\, Ice Cold Milk\, and Fresh Baked Cookie.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270128@openai.local
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:🍎 Lunch — Mac & Cheese / Hot Dog
+DESCRIPTION:Entrée choices: Creamy Mac & Cheese\; Hot Dog\; Nacho Power Pack. Served with Fresh Fruit & Veggie Bar\, Seasoned Mixed Veggies\, Ice Cold Milk\, and Animal Crackers.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:lunch-20270129@openai.local
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🍎 Lunch — School Baked Pizza / Hummus Lunch
+DESCRIPTION:Entrée choices: School Baked Pizza\; Hummus Fun Lunch\; Sunbutter & Jelly with String Cheese. Served with Fresh Fruit & Veggie Bar\, Marinated Chick Peas\, Ice Cold Milk\, and Frozen Juice Cup.
+END:VEVENT
 END:VCALENDAR

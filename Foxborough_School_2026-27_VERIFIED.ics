@@ -2415,4 +2415,44 @@ DTEND;VALUE=DATE:20270130
 SUMMARY:🍎 Lunch — School Baked Pizza / Hummus Lunch
 DESCRIPTION:Entrée choices: School Baked Pizza\; Hummus Fun Lunch\; Sunbutter & Jelly with String Cheese. Served with Fresh Fruit & Veggie Bar\, Marinated Chick Peas\, Ice Cold Milk\, and Frozen Juice Cup.
 END:VEVENT
+BEGIN:VEVENT
+UID:burrell-pajama-day-20261223@openai.local
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:🧸 Pajama Day — Early Release
+DESCRIPTION:Burrell Pajama Day. This is also an early release day.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:foxborough-kindergarten-registration-20270101@openai.local
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:📝 Kindergarten Registration Opens
+DESCRIPTION:Foxborough kindergarten registration opens today. Registration link will be sent out.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:foxborough-digital-safety-20270113@openai.local
+DTSTART;TZID=America/New_York:20270113T171500
+DTEND;TZID=America/New_York:20270113T203000
+SUMMARY:📱 Digital Safety, Empathy & Mindfulness
+LOCATION:Foxborough High School
+DESCRIPTION:Free Foxborough Public Schools family event featuring internet safety speaker Richard Guerry. Doors open at 5:15 PM for dinner. Dinner served at 5:30 PM. Childcare begins and presentation starts at 6:00 PM. Free dinner and childcare for school-aged children. Registration required by January 11.
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-kindergarten-specialists-term-end-20270122@openai.local
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:📚 Term Ends — Kindergarten & Specialists
+END:VEVENT
+
+BEGIN:VEVENT
+UID:burrell-kindergarten-specialists-report-cards-20270129@openai.local
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:📄 Report Cards — Kindergarten & Specialists
+DESCRIPTION:Report cards issued for Kindergarten and Specialists.
+END:VEVENT
+
 END:VCALENDAR
